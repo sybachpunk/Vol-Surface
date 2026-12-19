@@ -1,0 +1,9 @@
+{
+  "n_raw_quotes": 9696,
+  "snapshot_date": "2024-10-15",
+  "snapshot_ts_et": "2024-10-15T16:00:00-04:00",
+  "snapshot_ts_utc": "2024-10-15T20:00:00+00:00",
+  "source": "public_options_dataset_hist_eod",
+  "spot": 579.78,
+  "ticker": "SPY"
+}
